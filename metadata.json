@@ -1,0 +1,6 @@
+{
+  "name": "Computer Spare Parts Tax Invoice",
+  "description": "Responsive GST tax invoice builder for computer spare parts and accessories with mobile card layout and A4 print support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
